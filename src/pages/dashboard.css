@@ -1,0 +1,111 @@
+.db-wrap {
+  padding: 18px 24px 24px;
+  background: #ffffff;
+}
+
+/* ===== TOP BLOCK ===== */
+.db-top {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+/* Title (Disket Mono look-alike fallback) */
+.db-header {
+  font-family: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  line-height: 1;
+  text-align: center;
+}
+
+/* ===== PAGE SELECTOR ===== */
+.db-pageTabs {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  justify-content: center;
+}
+
+.db-pageTab {
+  font-family: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 14px;
+  letter-spacing: 1.5px;
+  text-decoration: none;
+  color: #777;
+  padding: 4px 2px;
+  border-bottom: 2px solid transparent;
+}
+
+.db-pageTab.active {
+  color: #000;
+  border-bottom-color: #000;
+}
+
+/* ===== INDEX SELECTOR ===== */
+.db-indexTabs {
+  display: flex;
+  gap: 12px;
+  padding: 8px 10px;
+  border: 1px solid #cfcfcf;
+  border-radius: 999px;
+  background: #fff;
+}
+
+.db-indexTab {
+  border: 0;
+  background: transparent;
+  padding: 8px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  font-family: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+  font-size: 13px;
+  letter-spacing: 1px;
+  color: #333;
+}
+
+.db-indexTab.active {
+  background: #000;
+  color: #fff;
+}
+
+/* ===== GRID ===== */
+.db-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr;
+  gap: 16px;
+  align-items: stretch;
+}
+
+.db-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.db-rightStack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* ===== STATES ===== */
+.db-error {
+  margin: 8px auto 14px;
+  max-width: 1200px;
+  color: #b00020;
+  font-size: 14px;
+  text-align: center;
+}
+
+.db-skeleton {
+  padding: 18px;
+  border: 1px dashed #ddd;
+  border-radius: 12px;
+  color: #888;
+}

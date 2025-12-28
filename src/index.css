@@ -1,0 +1,44 @@
+:root {
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+
+html, body, #root { height: 100%; }
+
+@font-face {
+  font-family: "Disket Mono";
+  src: url("./assets/fonts/DisketMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Disket Mono";
+  src: url("./assets/fonts/DisketMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  margin: 0;
+  overflow: hidden; /* no page scroll */
+  background: #ffffff;
+  color: #0b0f19;
+  font-family: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    "Liberation Mono", "Courier New", monospace;
+}
+
+.pageShell {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.pageContent {
+  flex: 1;
+  padding: 14px 18px 18px;
+  overflow: hidden;
+}

@@ -1,0 +1,142 @@
+:root{
+  --mono: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+}
+
+.bc-card{
+  background: #fff;
+  border: 1px solid rgba(15,23,42,0.12);
+  border-radius: 18px;
+  box-shadow: 0 12px 26px rgba(0,0,0,0.06);
+
+  /* slightly tighter padding */
+  padding: 14px 14px 10px;
+
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+}
+
+.bc-head{
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+/* ✅ Smaller title/subtitle */
+.bc-title{
+  font-family: var(--mono);
+  font-size: 18px;       /* was 22 */
+  font-weight: 900;
+  letter-spacing: 0.05em;
+}
+
+.bc-sub{
+  margin-top: 6px;
+  font-family: var(--mono);
+  font-size: 12px;       /* was 14 */
+  color: rgba(15,23,42,0.62);
+  letter-spacing: 0.05em;
+}
+
+/* ✅ Smaller badge */
+.bc-badge{
+  font-family: var(--mono);
+  font-weight: 900;
+  font-size: 12px;       /* was 14 */
+  letter-spacing: 0.10em;
+  padding: 8px 12px;     /* smaller */
+  border-radius: 999px;
+  background: rgba(16,185,129,0.12);
+  border: 2px solid rgba(16,185,129,0.26);
+  color: rgba(6,95,70,0.95);
+}
+
+/* ✅ Scroll stays ONLY inside this */
+.bc-tableWrap{
+  background: rgba(15,23,42,0.02);
+  border: 1px solid rgba(15,23,42,0.10);
+  border-radius: 16px;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+
+  flex: 1;
+  min-height: 0;
+}
+
+.bc-table{
+  min-width: 0;
+}
+
+/* ✅ Much tighter rows so more visible */
+.bc-row{
+  display: grid;
+
+  /* tighter numeric columns */
+  grid-template-columns: 1fr 88px 88px;  /* was 120/120 */
+  gap: 8px;
+
+  align-items: center;
+
+  /* tighter padding => more rows visible */
+  padding: 10px 14px;    /* was 16px 18px */
+  border-bottom: 1px solid rgba(15,23,42,0.08);
+  font-family: var(--mono);
+}
+
+.bc-row:last-child{ border-bottom: none; }
+
+.bc-rowHead{
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: rgba(255,255,255,0.92);
+  backdrop-filter: blur(6px);
+
+  font-size: 12px;       /* was 14 */
+  font-weight: 900;
+  letter-spacing: 0.10em;
+  color: rgba(15,23,42,0.65);
+}
+
+/* ✅ Smaller table body fonts */
+.bc-timeVal{
+  font-size: 16px;       /* was 22 */
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  color: rgba(15,23,42,0.92);
+}
+
+.bc-advVal{
+  text-align: right;
+  font-size: 16px;       /* was 22 */
+  font-weight: 900;
+  color: rgba(16,185,129,0.95);
+}
+
+.bc-decVal{
+  text-align: right;
+  font-size: 16px;       /* was 22 */
+  font-weight: 900;
+  color: rgba(239,68,68,0.95);
+}
+
+/* ✅ Smaller empty/loading text */
+.bc-state{
+  padding: 14px 14px;
+  font-family: var(--mono);
+  font-size: 12px;
+  color: rgba(15,23,42,0.62);
+}
+
+/* ✅ Smaller footer */
+.bc-foot{
+  margin-top: 10px;
+  font-family: var(--mono);
+  font-size: 11px;       /* was 13 */
+  color: rgba(15,23,42,0.55);
+  letter-spacing: 0.05em;
+}

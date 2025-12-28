@@ -1,0 +1,187 @@
+:root{
+  --mono: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+    "Courier New", monospace;
+
+  --bg: #ffffff;
+  --text: #0b0f17;
+  --muted: rgba(15, 23, 42, 0.62);
+
+  --border: rgba(15, 23, 42, 0.12);
+  --shadow: 0 12px 26px rgba(0,0,0,0.06);
+}
+
+*{ box-sizing: border-box; }
+
+.hist-page{
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--mono);
+}
+
+/* Header */
+.hist-header{
+  padding: 22px 18px 10px;
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+.hist-brand{
+  position: absolute;
+  left: 24px;
+  top: 18px;
+  font-size: 30px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+}
+
+.hist-controls{
+  width: min(980px, 92vw);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding-top: 6px;
+}
+
+.hist-tabs{
+  display: flex;
+  gap: 34px;
+}
+
+.hist-tab{
+  text-decoration: none;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 14px;
+  letter-spacing: 0.22em;
+  color: rgba(15, 23, 42, 0.55);
+  padding: 6px 6px 8px;
+  border-bottom: 2px solid transparent;
+}
+
+.hist-tab.active{
+  color: rgba(15, 23, 42, 0.95);
+  border-bottom: 2px solid rgba(15, 23, 42, 0.90);
+  font-weight: 900;
+}
+
+.hist-pills{
+  display: inline-flex;
+  border: 1px solid rgba(15,23,42,0.28);
+  border-radius: 999px;
+  padding: 6px;
+  gap: 8px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+.hist-pill{
+  border: 1px solid transparent;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  padding: 10px 18px;
+  border-radius: 999px;
+  cursor: pointer;
+  color: rgba(15,23,42,0.82);
+}
+
+.hist-pill.active{
+  background: #0b0f17;
+  color: #fff;
+}
+
+.hist-pill:disabled{ opacity: 0.4; cursor: not-allowed; }
+
+.hist-dateRow{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.hist-dateBox{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid rgba(15,23,42,0.22);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.05);
+}
+
+.hist-dateInput{
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--mono);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  padding: 8px 10px;
+}
+
+.hist-apply{
+  border: none;
+  cursor: pointer;
+  background: #0b0f17;
+  color: #fff;
+  border-radius: 12px;
+  padding: 10px 14px;
+  font-family: var(--mono);
+  letter-spacing: 0.14em;
+  font-size: 12px;
+  font-weight: 900;
+}
+
+.hist-note{
+  font-size: 12px;
+  color: var(--muted);
+  min-height: 16px;
+}
+
+/* ✅ FIXED GRID HEIGHT so right stack has space for TWO cards */
+.hist-grid{
+  width: min(1320px, 94vw);
+  margin: 10px auto 0;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 18px;
+
+  /* This is the important part */
+  height: calc(100vh - 220px); /* gives room for header + pads */
+  min-height: 640px;          /* prevents right-bottom from collapsing */
+}
+
+/* ✅ IMPORTANT: allow children to shrink and scroll correctly */
+.hist-left,
+.hist-right{
+  min-width: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+/* ✅ Right side MUST be a 2-row grid so both are always visible */
+.hist-right{
+  display: grid;
+  grid-template-rows: 1fr 1fr;  /* 15m and 1h equal height */
+  gap: 18px;
+  min-height: 0;
+}
+
+.hist-rightTop,
+.hist-rightBottom{
+  min-height: 0;   /* allow internal scroll in card */
+}
+
+.hist-bottomPad{ height: 26px; }
+
+@media (max-width: 1050px){
+  .hist-brand{ position: static; margin-bottom: 8px; text-align: center; }
+  .hist-header{ flex-direction: column; align-items: center; }
+  .hist-grid{ grid-template-columns: 1fr; height: auto; min-height: unset; }
+  .hist-right{ grid-template-rows: auto; }
+}

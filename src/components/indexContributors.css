@@ -1,0 +1,111 @@
+.ic-card {
+  background: #fff;
+  border: 1px solid #e7e7e7;
+  border-radius: 18px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  min-height: 0; /* ✅ critical */
+}
+
+.ic-head {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.ic-title {
+  font-weight: 900;
+  font-size: 18px;
+}
+
+.ic-sub {
+  margin-top: 4px;
+  font-size: 12px;
+  color: #666;
+}
+
+.ic-total {
+  align-self: flex-start;
+  padding: 8px 12px;
+  border-radius: 999px;
+  font-weight: 900;
+  font-size: 13px;
+  border: 1px solid;
+}
+
+.ic-totalPos {
+  background: #eaf7ee;
+  color: #0c7a3e;
+  border-color: #cfe9d6;
+}
+
+.ic-totalNeg {
+  background: #fdecec;
+  color: #b42318;
+  border-color: #f5b4b0;
+}
+
+/* ✅ SCROLL AREA */
+.ic-list {
+  overflow: auto;
+  max-height: 680px; /* match your 5m card height */
+  border-top: 1px solid #f0f0f0;
+  padding-top: 8px;
+  min-height: 0; /* ✅ critical */
+}
+
+.ic-row {
+  display: grid;
+  grid-template-columns: 160px 90px 1fr;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f4f4f4;
+}
+
+.ic-sym {
+  font-weight: 900;
+  letter-spacing: 0.5px;
+}
+
+.ic-val {
+  font-weight: 900;
+  text-align: right;
+}
+
+.ic-val.pos {
+  color: #0c7a3e;
+}
+
+.ic-val.neg {
+  color: #d0342c;
+}
+
+.ic-barTrack {
+  height: 18px;
+  border-radius: 999px;
+  background: #efefef;
+  overflow: hidden;
+}
+
+.ic-barFill {
+  height: 100%;
+  border-radius: 999px;
+}
+
+.ic-barFill.pos {
+  background: #00c853; /* bright green */
+}
+
+.ic-barFill.neg {
+  background: #ff3b30;
+}
+
+.ic-foot {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #777;
+}

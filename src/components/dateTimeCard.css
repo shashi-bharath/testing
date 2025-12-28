@@ -1,0 +1,30 @@
+.dtCard {
+  height: 100%;
+  min-height: 0;
+  border-radius: 16px;
+  background: #ffffff;
+  border: 1px solid #e7eaf2;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+  padding: 14px 14px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  font-family: "Disket Mono", ui-monospace, monospace;
+}
+
+.dtTime {
+  font-weight: 700;
+  font-size: 28px;
+  letter-spacing: 0.6px;
+  color: #0b0f19;
+}
+
+.dtMeta {
+  margin-top: 6px;
+  display: flex;
+  gap: 10px;
+  color: #667085;
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: 0.6px;
+}

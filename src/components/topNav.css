@@ -1,0 +1,206 @@
+/* =========================================================
+   Professional header — Disket Mono everywhere
+   ========================================================= */
+
+.tn-shell {
+  background: #ffffff;
+  border-bottom: 1px solid #eceef3;
+  padding: 12px 18px 10px;
+
+  /* 🔒 Force Disket Mono for entire header */
+  font-family: "Disket Mono", ui-monospace, SFMono-Regular, Menlo, Monaco,
+    Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.tn-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.tn-rowBottom {
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #f1f3f8;
+}
+
+/* ---------- Brand ---------- */
+
+.tn-brand {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 220px;
+}
+
+.tn-brandTop {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tn-mark {
+  width: 10px;
+  height: 10px;
+  border-radius: 3px;
+  background: #0b0f19;
+  box-shadow: 0 0 0 3px #f3f5fa;
+}
+
+.tn-nameBlock {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.tn-title {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 1.1px;
+  color: #0b0f19;
+  line-height: 1.1;
+}
+
+.tn-tagline {
+  font-size: 11px;
+  font-weight: 600;
+  color: #667085;
+  letter-spacing: 0.2px;
+}
+
+.tn-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #667085;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.tn-metaDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #12b76a;
+  box-shadow: 0 0 0 3px #ecfdf3;
+}
+
+/* ---------- Page selector (Dashboard / Historical) ---------- */
+
+.tn-tabs {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tn-tab {
+  border: 1px solid #e6e9f0;
+  background: #ffffff;
+  color: #111827;
+  padding: 7px 10px;
+  border-radius: 10px;
+
+  /* 🔒 Disket Mono */
+  font-family: "Disket Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.6px;
+
+  cursor: pointer;
+  transition: background 120ms ease, border-color 120ms ease;
+}
+
+.tn-tab:hover {
+  background: #f7f8fc;
+  border-color: #d7dbe6;
+}
+
+.tn-tab.isActive {
+  background: #f2f4f8;
+  border-color: #0b0f19;
+}
+
+/* ---------- Index selector (segmented control) ---------- */
+
+.tn-segWrap {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #dfe3ee;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 3px;
+  gap: 3px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.05);
+}
+
+.tn-segBtn {
+  border: none;
+  background: transparent;
+  color: #344054;
+  padding: 7px 10px;
+  border-radius: 10px;
+
+  /* 🔒 Disket Mono */
+  font-family: "Disket Mono", ui-monospace, monospace;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+
+  cursor: pointer;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.tn-segBtn:hover {
+  background: #f6f7fb;
+}
+
+.tn-segBtn.isActive {
+  background: #0b0f19;
+  color: #ffffff;
+}
+
+/* ---------- Right hint ---------- */
+
+.tn-rightHint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-left: auto;
+}
+
+.tn-hintPill {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #ecfdf3;
+  color: #027a48;
+  border: 1px solid #cdeedc;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 860px) {
+  .tn-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .tn-rowBottom {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .tn-rightHint {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .tn-title { font-size: 16px; }
+  .tn-tab { font-size: 11px; }
+  .tn-segBtn { font-size: 11px; }
+}
